@@ -1,4 +1,4 @@
-### Hi there! 👋 I'm Sadeepa Anthony (@sadee22)
+### Hello everyone! 👋 I'm Sadeepa Anthony (@sadee22)
 
 🎓 **5th Semester International Information Systems Student** at Technische Hochschule Augsburg, Germany  
 💻 Passionate about **Software Development, Data Analytics, Process Automation & Local AI Workflows**  
