@@ -26,7 +26,7 @@
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadee22&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=sadee22&show_icons=true&theme=tokyonight&hide_border=true" alt="Sadi's GitHub Stats" />
+  <!-- <img src="https://github-readme-stats.vercel.app/api?username=sadee22&show_icons=true&theme=tokyonight&hide_border=true" alt="Sadi's GitHub Stats" /> -->
 </p>
 
 ---
