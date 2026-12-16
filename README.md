@@ -1,7 +1,5 @@
 ### Hello everyone! 👋 I'm Sadeepa Anthony (@sadee22)
 
-![Profile Views](https://komarev.com/ghpvc/?username=sadee22&label=Profile%20Views&color=0070F2&style=for-the-badge)
-
 🎓 **5th Semester International Information Systems Student** at Technische Hochschule Augsburg, Germany  
 💻 Passionate about **Software Development, Data Analytics, Process Automation & Local AI Workflows**  
 🌱 Currently building full-stack Python applications, database systems, and enterprise solutions  
