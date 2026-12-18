@@ -3,7 +3,7 @@
 
 🎓 **5th Semester International Information Systems Student** at Technische Hochschule Augsburg, Germany  
 💻 Passionate about **Software Development, Data Analytics, Process Automation & Local AI Workflows**  
-🌱 Currently building full-stack Python applications, database systems, and enterprise solutions  
+🌱 Currently building full-stack Python applications, database systems, and enterprise solutions    
 
 ---
 
