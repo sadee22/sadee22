@@ -1,24 +1,24 @@
-### Hello everyone! 👋 I'm Sadeepa Anthony (@sadee22)
+## Hello everyone! 👋 I'm Sadeepa Anthony (@sadee22)
 
-
-🎓 **5th Semester International Information Systems Student** at Technische Hochschule Augsburg, Germany  
-💻 Passionate about **Software Development, Data Analytics, Process Automation & Local AI Workflows**  
-🌱 Currently building full-stack Python applications, database systems, and enterprise solutions     
+🎓 **5th Semester International Information Systems Student** at **Technische Hochschule Augsburg**, Germany  
+💻 Focused on **Full-Stack Software Development, Data Analytics, Process Automation & Local AI Workflows**  
+🚀 Building **Python / FastAPI backends, Next.js web apps, relational databases**, and practical enterprise solutions
 
 ---
 
-### 🛠️ Technologies & Tools
-
+### 💻 Primary Languages & Development Focus
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-- **Python:** Backend APIs (FastAPI), Streamlit prototypes, Data Analytics (Pandas / Jupyter)
-- **TypeScript:** Modern web frontends (Next.js)
-- **SQL:** Relational databases (PostgreSQL, MySQL, SQLite)
-- **Java:** Object-oriented software development & university coursework
+```text
+Python       ██████████░░░░░░░░░░  50%  · FastAPI Backends, Data Analytics & Automation
+TypeScript   █████░░░░░░░░░░░░░░░  25%  · Next.js Full-Stack Web Interfaces
+SQL          ███░░░░░░░░░░░░░░░░░  15%  · PostgreSQL, MySQL & SQLite Data Modeling
+Java         ██░░░░░░░░░░░░░░░░░░  10%  · Object-Oriented Design & Coursework
+
 
 ### 🛠️ Frameworks, Data & Tools
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
